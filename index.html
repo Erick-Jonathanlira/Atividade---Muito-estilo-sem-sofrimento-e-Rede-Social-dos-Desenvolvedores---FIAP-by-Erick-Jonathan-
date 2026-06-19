@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinanceApp - Dashboard</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100">
+
+    <div class="flex min-h-screen">
+
+        <!-- Sidebar -->
+        <aside class="sidebar bg-white shadow-md">
+
+            <div class="logo-container">
+                <div class="logo-icon">
+                    $
+                </div>
+                <h1 class="logo-text">FinanceApp</h1>
+            </div>
+
+            <div class="user-card">
+                <div class="user-avatar">
+
+                </div>
+
+                <div>
+                    <h3 class="user-name">João Silva</h3>
+                    <p class="user-email">joao@email.com</p>
+                </div>
+            </div>
+
+            <nav class="menu">
+                <a href="#" class="menu-item active">
+                     Início
+                </a>
+
+                <a href="#" class="menu-item">
+                     Transações
+                </a>
+
+                <a href="#" class="menu-item">
+                     Relatórios
+                </a>
+
+                <a href="#" class="menu-item">
+                     Contas
+                </a>
+
+                <a href="#" class="menu-item">
+                    ⚙ Configurações
+                </a>
+            </nav>
+
+            <div class="notification">
+                 Notificações
+                <span class="notification-badge">3</span>
+            </div>
+
+        </aside>
+
+        <!-- Conteúdo -->
+        <main class="flex-1 p-6">
+
+            <h1 class="text-3xl font-semibold text-gray-800">
+                Painel Financeiro
+            </h1>
+
+            <p class="text-gray-500 mb-8">
+                Acompanhe suas receitas, despesas e metas financeiras
+            </p>
+
+            <!-- Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+
+                <div class="card">
+                    <div class="card-icon income">
+
+                    </div>
+
+                    <p class="card-title">
+                        Saldo Total
+                    </p>
+
+                    <h2 class="card-value">
+                        R$ 42.580
+                    </h2>
+
+                    <span class="positive">
+                        ↗ 12,5% em relação ao mês anterior
+                    </span>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon income">
+                        ↗
+                    </div>
+
+                    <p class="card-title">
+                        Receita Mensal
+                    </p>
+
+                    <h2 class="card-value">
+                        R$ 9.800
+                    </h2>
+
+                    <span class="positive">
+                        ↗ 8,5% em relação ao mês anterior
+                    </span>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon expense">
+                        ↘
+                    </div>
+
+                    <p class="card-title">
+                        Despesas Mensais
+                    </p>
+
+                    <h2 class="card-value">
+                        R$ 7.200
+                    </h2>
+
+                    <span class="negative">
+                        ↘ 3,2% em relação ao mês anterior
+                    </span>
+                </div>
+
+            </div>
+
+            <!-- Tabela + gráfico -->
+            <div class="grid grid-cols-1 xl:grid-cols-4 gap-6">
+
+                <!-- Tabela -->
+                <div class="xl:col-span-3 bg-white rounded-xl shadow-sm p-6">
+
+                    <h2 class="section-title">
+                        Transações Recentes
+                    </h2>
+
+                    <div class="overflow-x-auto">
+
+                        <table class="w-full">
+
+                            <thead>
+                                <tr>
+                                    <th>Descrição</th>
+                                    <th>Categoria</th>
+                                    <th>Data</th>
+                                    <th>Valor</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+
+                                <tr>
+                                    <td>Depósito de Salário</td>
+                                    <td>Receita</td>
+                                    <td>28/04/2026</td>
+                                    <td class="text-green-600 font-semibold">
+                                        +R$ 9.800
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>Pagamento de Aluguel</td>
+                                    <td>Moradia</td>
+                                    <td>27/04/2026</td>
+                                    <td>R$ 2.400</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Supermercado</td>
+                                    <td>Alimentação</td>
+                                    <td>26/04/2026</td>
+                                    <td>R$ 156</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Posto de Gasolina</td>
+                                    <td>Transporte</td>
+                                    <td>25/04/2026</td>
+                                    <td>R$ 65</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Projeto Freelancer</td>
+                                    <td>Receita</td>
+                                    <td>24/04/2026</td>
+                                    <td class="text-green-600 font-semibold">
+                                        +R$ 1.500
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <td>Restaurante</td>
+                                    <td>Alimentação</td>
+                                    <td>23/04/2026</td>
+                                    <td>R$ 89</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Conta de Luz</td>
+                                    <td>Utilidades</td>
+                                    <td>22/04/2026</td>
+                                    <td>R$ 120</td>
+                                </tr>
+
+                            </tbody>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+                <!-- Gráfico fake -->
+                <div class="bg-white rounded-xl shadow-sm p-6">
+
+                    <h2 class="section-title">
+                        Despesas por Categoria
+                    </h2>
+
+                    <div class="chart-circle"></div>
+
+                    <ul class="chart-legend">
+                        <li>Moradia - R$ 2.400</li>
+                        <li>Alimentação - R$ 1.200</li>
+                        <li>Transporte - R$ 800</li>
+                        <li>Lazer - R$ 600</li>
+                        <li>Utilidades - R$ 500</li>
+                        <li>Outros - R$ 900</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
